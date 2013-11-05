@@ -20,4 +20,12 @@ http://www.istockphoto.com/
 http://www.shutterstock.com/ 
 
 1. Holder Java Script, for image place holder  
-https://github.com/imsky/holder  
+https://github.com/imsky/holder 
+
+1. Other Reference Web Sites
+http://www.crcna.org/welcome  
+http://westgatechurch.org/  
+http://www.incarnationtoronto.ca/  
+http://www.svca.cc/index.html  
+http://www.qhc.org/main.php  
+http://www.rolcc.net/rolcc/  
