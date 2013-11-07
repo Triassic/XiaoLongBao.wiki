@@ -14,6 +14,7 @@ http://www.stockvault.net/
 http://all-free-download.com/  
 http://sc.chinaz.com/  
 http://www.sccnn.com/  
+http://www.16sucai.com/  
 http://www.sucaitianxia.com/  
 http://www.tooopen.com/  
 http://www.dreamstime.com/  
