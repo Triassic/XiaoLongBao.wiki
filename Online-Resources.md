@@ -19,6 +19,9 @@ http://www.dreamstime.com/
 http://www.istockphoto.com/  
 http://www.shutterstock.com/ 
 
+1. CSS Gradient Color  
+http://www.colorzilla.com/gradient-editor/  
+
 1. Holder Java Script, for image place holder  
 https://github.com/imsky/holder 
 
