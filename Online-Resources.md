@@ -40,7 +40,7 @@ http://www.hoc1.org/
 http://mindmup.github.io/bootstrap-wysiwyg/  
 https://github.com/xing/wysihtml5  
 http://kevin.oconnor.mp/pagedown-bootstrap/  
-http://toopay.github.io/bootstrap-markdown/ 
+http://toopay.github.io/bootstrap-markdown/  
 http://hackerwins.github.io/summernote/   
 
 1. Others  
