@@ -40,3 +40,6 @@ http://www.hoc1.org/
 http://mindmup.github.io/bootstrap-wysiwyg/  
 https://github.com/xing/wysihtml5  
 http://kevin.oconnor.mp/pagedown-bootstrap/  
+
+1. Others  
+http://bootsnipp.com/resources  
