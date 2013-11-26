@@ -23,6 +23,7 @@ http://www.shutterstock.com/
 http://www.grsites.com/archive/textures/  
 http://www.demilked.com/free-paper-textures-backgrounds/  
 http://www.webtexture.net/category/textures/  
+http://www.rgbstock.com/  
 
 1. CSS Gradient Color  
 http://www.colorzilla.com/gradient-editor/  
