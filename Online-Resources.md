@@ -27,6 +27,7 @@ http://www.rgbstock.com/
 
 1. CSS Gradient Color  
 http://www.colorzilla.com/gradient-editor/  
+http://www.computerhope.com/htmcolor.htm
 
 1. Holder Java Script, for image place holder  
 https://github.com/imsky/holder 
