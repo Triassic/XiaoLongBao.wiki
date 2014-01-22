@@ -89,6 +89,9 @@ http://docs.joomla.org/Git_for_Coders
 1. To test the pull request, also please go to the pull request and check the command line.  
 `git pull https://github.com/<UserName>/<RepoName>.git <BranchName>`
 
+1. Merge tool  
+`git mergetool`
+
 <a name="eclipse"/>
 # Eclipse
 1. Download Eclipse
