@@ -51,3 +51,6 @@ https://github.com/gollum/gollum
 
 1. Others  
 http://bootsnipp.com/resources  
+
+1. File Upload Plugin
+https://github.com/blueimp/jQuery-File-Upload/wiki/jQuery-File-Upload-9.5-with-CodeIgniter-2.1.4  
