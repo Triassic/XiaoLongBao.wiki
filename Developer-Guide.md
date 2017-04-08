@@ -22,57 +22,48 @@ https://github.com/Triassic/XiaoLongBao
 
 1. Goto: https://github.com/Triassic/XiaoLongBao
 
-1. Click "Fork" to fork the repository from Triassic to your own account. Now, you should have the remote repository on your account.
+1. Click "Clone or download" button and copy the command
 
-1. Create local repository on your workstation. You should have the "origin" repository reference points to the remote repository on your GitHub afterward.  
-`git clone https://github.com/<Your Account>/XiaoLongBao.git .`
+1. Create local repository on your workstation. Go to any local directory:
+`git clone https://github.com/Triassic/XiaoLongBao.git`
+Now you have your local git repository.
 
-1. Setup the upstream repository reference on your local repository.  
-`git remote add upstream https://github.com/Triassic/XiaoLongBao.git`
-
-1. Sync the master branch in local repository from upstream repository.  
-`git pull upstream master`
-
-1. Sync the remote "origin" repository from the local master branch.  
-`git push origin master`
-
+1. Sync the master branch in local repository from remote repository.  
+`git checkout master`
+`git pull`
 
 ## Development Steps
 
-1. Create a branch from master for development, for example: feature-dev.  
-`git branch feature-dev`
+1. Create a branch from master for development, for example: lei.worship.fix.verse . For each feature/bug, you could have a separate branch with a meaningful name.
+`git branch <feature_branch>`
 
-1. Switch from master to  feature-dev.  
-`git checkout feature-dev`
+1. Switch from master to your feature branch.  
+`git checkout <feature_branch>`
 
 1. Modify files
 
-1. Commit the files to feature-dev branch. At this point, all the changes are in your local repository only.  
+1. Commit the files to the feature branch. At this point, all the changes are in your local repository only.  
 `git commit -a`
 
-1. Push the feature-dev from local repository to the remote "origin" repository.  
-`git push origin feature-dev`
+1. Push the feature branch from local repository to the remote repository.  
+`git push origin <feature_branch>`
     
-1. Do the "pull request" on the feature-dev branch in GitHub.
+1. Go to GitHub, create a "pull request" (merge from <feature_branch> to master).
 
 1. For core team members only:  
-    Go to the Triassic account, do the review and accept the pull request.
+    Go to the Triassic account, do the review and merge the pull request. Then delete that feature branch
 
-## Sycn with upstream
-1. Switch to master branch in local repository.  
+## Sync between branches
+1. Get latest master
 `git checkout master`
+`git pull`
 
-1. Sync the master branch in local repository from upstream repository.  
-`git pull upstream master`
+1. See local branches, delete obsolete branch
+`git branch`
+`git branch -D <branch_to_be_deleted>
 
-1. Sync to the remote origin repository from the master branch in local repository.  
-`git push origin master`
-
-## Sync between branch
-1. Switch to development branch.  
-`git checkout feature-dev`
-
-1. Sync the development branch from master branch.  
+1. Sync latest master branch to development branch.
+`git checkout <feature_branch>`  
 `git merge master`
 
 ## Reference Link:
@@ -83,11 +74,9 @@ http://docs.joomla.org/Git_for_Coders
 1. Reset the current branch to be the same as master branch.  
 `git reset --hard master`
 
-1. Delete branch in the remote repository.  
-`git push origin --delete <BranchName>`
-
-1. To test the pull request, also please go to the pull request and check the command line.  
-`git pull https://github.com/<UserName>/<RepoName>.git <BranchName>`
+1. See local changes
+`git diff .` : untracked changes
+`git diff HEAD HEAD~1` : diff between commits
 
 1. Merge tool  
 `git mergetool`
