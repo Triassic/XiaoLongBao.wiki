@@ -35,7 +35,6 @@ Now you have your local git repository.
 ## Development Steps
 
 1. Create a branch from master for development, for example: lei.worship.fix.verse. For each feature/bug, you could have a separate branch with a meaningful name.
-
 `git checkout -b <feature_branch>`
 
 1. Switch from master to your feature branch.  
