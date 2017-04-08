@@ -34,8 +34,9 @@ Now you have your local git repository.
 
 ## Development Steps
 
-1. Create a branch from master for development, for example: lei.worship.fix.verse . For each feature/bug, you could have a separate branch with a meaningful name.
-`git branch <feature_branch>`
+1. Create a branch from master for development, for example: lei.worship.fix.verse. For each feature/bug, you could have a separate branch with a meaningful name.
+
+`git checkout -b <feature_branch>`
 
 1. Switch from master to your feature branch.  
 `git checkout <feature_branch>`
@@ -51,7 +52,7 @@ Now you have your local git repository.
 1. Go to GitHub, create a "pull request" (merge from <feature_branch> to master).
 
 1. For core team members only:  
-    Go to the Triassic account, do the review and merge the pull request. Then delete that feature branch
+    Go to the Triassic account, do the review and merge the pull request. Then delete that feature branch.
 
 ## Sync between branches
 1. Get latest master
